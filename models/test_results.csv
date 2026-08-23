@@ -1,0 +1,17 @@
+message,label,prediction,actual_result,predicted_result,correct
+"Hey, are you coming to college tomorrow?",0,0,HAM,HAM,True
+Can you send me the project report?,0,0,HAM,HAM,True
+Your meeting is scheduled for 10 AM tomorrow.,0,0,HAM,HAM,True
+Mom asked me to call her when I reach home.,0,0,HAM,HAM,True
+Let's meet at the library after lunch.,0,0,HAM,HAM,True
+Please call me when you are free.,0,0,HAM,HAM,True
+Your Amazon order has been delivered.,0,0,HAM,HAM,True
+Can you please send me the assignment?,0,0,HAM,HAM,True
+Congratulations! You have won a free prize. Click here to claim now!,1,1,SPAM,SPAM,True
+URGENT! You have won 10 lakh rupees. Call now to claim your reward.,1,1,SPAM,SPAM,True
+You are selected as a lucky winner. Claim your cash prize immediately.,1,1,SPAM,SPAM,True
+FREE entry to win a brand new car. Text WIN to 12345.,1,1,SPAM,SPAM,True
+Get a special discount today only. Click the link to claim your offer.,1,1,SPAM,SPAM,True
+You have won a FREE iPhone. Claim your reward now!,1,1,SPAM,SPAM,True
+URGENT! Claim your FREE reward immediately!,1,1,SPAM,SPAM,True
+Congratulations! You have been selected for a cash reward.,1,1,SPAM,SPAM,True

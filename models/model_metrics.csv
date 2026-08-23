@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,True Negative,False Positive,False Negative,True Positive
+Linear SVM,0.9864341085271318,0.9830508474576272,0.90625,0.943089430894309,902,2,12,116
